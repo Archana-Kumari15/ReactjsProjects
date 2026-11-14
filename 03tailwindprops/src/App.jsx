@@ -20,7 +20,4 @@ function App() {
   )
 }
 
-
-C:\Program Files\Git
-
 export default App;
