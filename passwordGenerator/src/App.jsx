@@ -42,7 +42,7 @@ useEffect(()=>{
               type="text"
               value={password}
               placeholder="Your password"
-              className="outline-none w-full py-1 px-3 bg-white text-gray-700"
+              className="outline-none w-full py-1 px-3 bg-white text-gray-800"
               readOnly
               ref={passwordRef}
            />
